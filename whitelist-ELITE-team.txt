@@ -4,4 +4,4 @@ userid
 
 username
 {1} = try_Ez67
-{2} = blockspin_eliteteam
+{2} = Blockspin_Eliteteam
